@@ -1,0 +1,1 @@
+DONCHIANLADDER: 18-bar Donchian breakout +0.5% buffer, EMA24/24h trend and >=50% universe breadth, 12.5% rungs laddered to the 25% cap on proven winners, -3% hard / -2.5% trail / 10-bar-low exits, drawdown brake — dev -$92.77 vs buy-and-hold -$864.78 (+$772 margin), 10 trades, 1.59% max DD
